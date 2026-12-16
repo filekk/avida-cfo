@@ -6,6 +6,7 @@ import AppIcon from "@/components/ui/AppIcon.vue";
 import { NAV_ITEMS, type NavItem } from "@/constants/navigation";
 import { locale, t, tn } from "@/i18n";
 import { useDashboardStore } from "@/stores/dashboard";
+import { mlflowUrl } from "./mlflowLink";
 import { prefersReducedMotion } from "@/utils/motion";
 
 /**
@@ -73,6 +74,24 @@ watch([() => route.name, locale], () => revealActive(), { flush: "post" });
             </span>
           </Transition>
         </RouterLink>
+      </li>
+      <li v-if="mlflowUrl">
+        <a
+          :href="mlflowUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          :aria-label="t('MLflow (opens in a new tab)')"
+          :class="[
+            'relative flex items-center gap-3 whitespace-nowrap rounded-lg font-medium transition-colors duration-base',
+            orientation === 'vertical'
+              ? 'px-3 py-2.5 text-base text-side-fg hover:bg-white/5 hover:text-white'
+              : 'px-3 py-2 text-sm text-muted hover:bg-mist hover:text-fg',
+          ]"
+        >
+          <AppIcon name="chart" :size="orientation === 'vertical' ? 20 : 18" />
+          <span class="flex-1">MLflow</span>
+          <span aria-hidden="true" class="text-caption opacity-70">↗</span>
+        </a>
       </li>
     </ul>
   </nav>

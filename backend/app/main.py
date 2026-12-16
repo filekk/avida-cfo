@@ -120,6 +120,7 @@ def config():
         "demo_fallback": settings.demo_fallback,
         "forecast_days": settings.forecast_days,
         "today": settings.today().isoformat(),
+        "mlflow_ui_url": settings.mlflow_ui_url,
     }
 
 

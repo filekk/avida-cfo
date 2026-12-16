@@ -353,6 +353,8 @@ export interface AppConfig {
   demo_fallback: boolean;
   forecast_days: number;
   today: IsoDate;
+  /** Public MLflow UI address for the navigation link; "" = no link. */
+  mlflow_ui_url: string;
 }
 // ---- Ask your CFO (GET /api/ask/suggestions, POST /api/ask) -------------------------------------
 export type Lang = "en" | "de";

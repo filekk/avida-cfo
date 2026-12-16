@@ -48,6 +48,9 @@ class Settings:
         if o.strip()
     )
 
+    # Public MLflow UI address shown as a link in the app's navigation. Empty = no link.
+    mlflow_ui_url: str = os.getenv("MLFLOW_UI_URL", "").strip()
+
     def today(self) -> date:
         return date.fromisoformat(self.demo_today) if self.demo_today else date.today()
 

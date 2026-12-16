@@ -29,3 +29,5 @@ data:
   # see above); if MLflow is down the app keeps working, it just stops sending traces.
   MLFLOW_TRACKING_URI: "http://mlflow.avida-cfo.svc.cluster.local:5000"
   MLFLOW_EXPERIMENT_NAME: "avida-cfo-agents"
+  # Public MLflow UI address, shown as an "MLflow" link in the app's navigation. "" = no link.
+  MLFLOW_UI_URL: "https://mlflow.hackaton2026.sviniarskico.com"

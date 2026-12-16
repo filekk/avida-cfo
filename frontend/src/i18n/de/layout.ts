@@ -7,5 +7,6 @@ const de: Record<string, string> = {
   "Avida CFO, go to overview": "Avida CFO, zur Übersicht",
   "1 waiting": "1 wartet",
   "{n} waiting": "{n} warten",
+  "MLflow (opens in a new tab)": "MLflow (öffnet in neuem Tab)",
 };
 export default de;

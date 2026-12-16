@@ -82,6 +82,9 @@ metadata:
   name: mlflow
   labels: { app: mlflow }
 spec:
+  # Public address on our own domain (the app itself is at hackaton2026.sviniarskico.com).
+  # DNS: CNAME mlflow.hackaton2026.sviniarskico.com → the cluster's router (*.apps.<cluster-domain>).
+  host: mlflow.hackaton2026.sviniarskico.com
   to: { kind: Service, name: mlflow }
   port: { targetPort: http }
   tls: { termination: edge, insecureEdgeTerminationPolicy: Redirect }
